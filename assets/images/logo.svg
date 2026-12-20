@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" role="img" aria-label="DESSERTY.MO.KAVA — Кав'ярня · Кондитерська · Хмельницький">
+  <g transform="translate(6 12)">
+    <circle cx="48" cy="48" r="45" fill="#F6D5D2"/>
+    <circle cx="48" cy="48" r="41" fill="none" stroke="#4A2B21" stroke-width="1.2" stroke-dasharray="2 4" stroke-linecap="round"/>
+    <g transform="translate(16 15) scale(.5)" fill="none" stroke="#4A2B21" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="64" cy="26" rx="10" ry="16" transform="rotate(28 64 26)" fill="#8A5A40"/>
+      <path d="M56 36c6-6 8-14 16-20" stroke="#FBF4EA"/>
+      <path d="M26 56h60v14a30 30 0 0 1-30 30 30 30 0 0 1-30-30z" fill="#FFFCF7"/>
+      <path d="M86 62h7a9 9 0 0 1 0 18h-9"/>
+      <path d="M20 106h72"/>
+      <path d="M40 68q16 10 32 0" stroke="#A9BF8B"/>
+    </g>
+    <circle cx="70" cy="78" r="6" fill="#A9BF8B" stroke="#4A2B21" stroke-width="1.5"/>
+  </g>
+  <text x="112" y="58" font-family="Playfair Display, Georgia, serif" font-size="25" font-weight="600" fill="#4A2B21" letter-spacing=".5">DESSERTY</text>
+  <text x="112" y="84" font-family="Playfair Display, Georgia, serif" font-size="25" font-weight="600" fill="#8A5A40" letter-spacing=".5">.MO.KAVA</text>
+  <text x="112" y="104" font-family="Manrope, Arial, sans-serif" font-size="8.5" fill="#8B6F62" letter-spacing="1.6">КАВ'ЯРНЯ · КОНДИТЕРСЬКА · ХМЕЛЬНИЦЬКИЙ</text>
+</svg>

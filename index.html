@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DESSERTY.MO.KAVA — кав'ярня · кондитерська · Хмельницький</title>
+<meta name="description" content="Затишок і тепло у кожній деталі: ароматна кава та десерти власного виробництва у Хмельницькому. Дві локації: вул. Свободи, 20/1 та вул. Прибузька, 12/1.">
+<meta name="theme-color" content="#FBF4EA">
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Playfair+Display:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/fallback.js"></script>
+</head>
+<body id="top">
+
+<!-- Логотип-емблема (SVG-символ, масштабується без втрат) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo-mark" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="45" fill="#F6D5D2"/>
+    <circle cx="48" cy="48" r="41" fill="none" stroke="#4A2B21" stroke-width="1.2" stroke-dasharray="2 4" stroke-linecap="round"/>
+    <g transform="translate(16 15) scale(.5)" fill="none" stroke="#4A2B21" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="64" cy="26" rx="10" ry="16" transform="rotate(28 64 26)" fill="#8A5A40"/>
+      <path d="M56 36c6-6 8-14 16-20" stroke="#FBF4EA"/>
+      <path d="M26 56h60v14a30 30 0 0 1-30 30 30 30 0 0 1-30-30z" fill="#FFFCF7"/>
+      <path d="M86 62h7a9 9 0 0 1 0 18h-9"/><path d="M20 106h72"/><path d="M40 68q16 10 32 0" stroke="#A9BF8B"/>
+    </g>
+    <circle cx="70" cy="78" r="6" fill="#A9BF8B" stroke="#4A2B21" stroke-width="1.5"/>
+  </symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="#top" aria-label="DESSERTY.MO.KAVA — на початок">
+    <svg class="mark"><use href="#logo-mark"/></svg>
+    <span><b>DESSERTY.MO.KAVA</b><small>Кав'ярня · Кондитерська · Хмельницький</small></span>
+  </a>
+  <nav id="nav" aria-label="Розділи">
+    <a href="#menu">Меню</a><a href="#places">Локації</a><a href="#vibe">Атмосфера</a><a href="#contact">Зв'язок</a>
+    <button class="btn sm" data-open="modal">Написати</button>
+  </nav>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="eyebrow" data-r>Кав'ярня · Кондитерська · Хмельницький</p>
+    <h1 data-r style="--d:.08s">Затишок і тепло <em>у кожній деталі</em></h1>
+    <p class="lead" data-r style="--d:.16s">DESSERTY.MO.KAVA — ароматна кава та десерти власного виробництва у Хмельницькому. Кава для розмов, десерт для настрою, тортик для особливого дня.</p>
+    <div class="cta" data-r style="--d:.24s">
+      <a class="btn" href="#menu">Дивитись меню</a>
+      <a class="btn alt" href="#places">Локації</a>
+      <button class="btn ghost" data-open="modal">Зв'язок</button>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="par" data-speed="-.05"><div class="tilt hero-main" data-tilt>
+      <div class="face"><img src="assets/images/photo_12_2026-12-20_17-12-12.jpg" alt="Торт із макаронс і полуницею" fetchpriority="high"></div>
+      <span class="pop tag">Власне виробництво</span>
+    </div></div>
+    <div class="par f1" data-speed=".12"><div class="tilt" data-tilt><div class="face"><img src="assets/images/photo_11_2026-12-20_17-12-12.jpg" alt="Десерти-серця"></div></div></div>
+    <div class="par f2" data-speed="-.1"><div class="tilt" data-tilt><div class="face"><img src="assets/images/photo_33_2026-12-20_17-12-12.jpg" alt="Iced matcha" style="--pos:50% 55%"></div></div></div>
+    <div class="par medal" data-speed=".16"><svg><use href="#logo-mark"/></svg></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec wrap" id="menu">
+  <p class="eyebrow" data-r>Меню та напрямки</p>
+  <h2 data-r>Кава, десерти й торти</h2>
+  <div class="tabs" id="tabs" role="tablist" data-r></div>
+  <div class="grid" id="grid"></div>
+  <p class="note" data-r>Актуальні позиції та ціни уточнюйте в закладі або у директі.</p>
+</section>
+
+<!-- LOCATIONS -->
+<section class="sec wrap" id="places">
+  <p class="eyebrow" data-r>Дві локації у Хмельницькому</p>
+  <h2 data-r>Приходьте на каву</h2>
+  <div class="tabs" id="locTabs" role="tablist" data-r></div>
+  <div class="locs" id="locs"></div>
+</section>
+
+<!-- ATMOSPHERE -->
+<section class="sec wrap" id="vibe">
+  <p class="eyebrow" data-r>Атмосфера та команда</p>
+  <h2 data-r>Свіжі десерти, теплі емоції</h2>
+  <div class="mosaic" id="mosaic"></div>
+  <div class="team" data-r>
+    <div class="par" data-speed=".06"><div class="tilt" data-tilt><div class="face"><img src="assets/images/photo_29_2026-12-20_17-12-12.jpg" alt="Бариста готує каву" style="--pos:50% 60%"></div></div></div>
+    <div>
+      <p class="eyebrow">Команда</p>
+      <h3>Наші бариста вже чаклують над найсмачнішою кавою</h3>
+      <p>Кава з молоком чи без, на альтернативному молоці, холодна й гаряча — підберемо те, що підходить саме вам.</p>
+    </div>
+  </div>
+  <h3 class="sub" data-r>Бути DESSERTY.MO.KAVA — це…</h3>
+  <div class="snap" id="snap"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec wrap" id="contact">
+  <div class="contact">
+    <div data-r>
+      <p class="eyebrow">Зв'язок і замовлення</p>
+      <h2>Торт, бокс чи просто запитання?</h2>
+      <p>Підберемо дизайн, смак і бюджет саме під вас — зробимо ваше свято солодким і незабутнім.</p>
+      <div class="cta">
+        <button class="btn" data-open="modal" data-topic="Торт на замовлення">Замовити торт</button>
+        <button class="btn alt" data-open="modal" data-topic="Подарунковий бокс">Подарунковий бокс</button>
+        <button class="btn ghost" data-open="modal" data-topic="Запитання">Запитання</button>
+      </div>
+    </div>
+    <div class="faq" data-r>
+      <details><summary>Чи можна замовити торт?</summary><p>Так. Підберемо дизайн, смак і бюджет під вас — для замовлення пишіть у директ або через форму.</p></details>
+      <details><summary>Є кава на альтернативному молоці?</summary><p>Так, у нас є альтернативне молоко для кави — запитуйте бариста.</p></details>
+      <details><summary>Де вас знайти?</summary><p>Хмельницький: вул. Свободи, 20/1 та вул. Прибузька, 12/1.</p></details>
+      <details><summary>Чи є подарункові бокси?</summary><p>Так, збираємо подарункові бокси з десертами — напишіть нам, щоб обговорити наповнення.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="mark"><use href="#logo-mark"/></svg><span><b>DESSERTY.MO.KAVA</b><small>Кав'ярня · Кондитерська · Хмельницький</small></span></a>
+    <p>вул. Свободи, 20/1 · вул. Прибузька, 12/1<br>Хмельницький</p>
+    <p><a id="ig" href="#" target="_blank" rel="noopener">Instagram: @desserty_mo.kava</a></p>
+    <small>© 2026 DESSERTY.MO.KAVA · Концепт вебсайту</small>
+  </div>
+</footer>
+
+<!-- Нижня панель швидких дій (мобільні) -->
+<nav class="dock" aria-label="Швидкі дії">
+  <a href="#menu">Меню</a><a href="#places">Адреси</a><button data-open="modal">Написати</button>
+</nav>
+
+<!-- МОДАЛКА / ФОРМА-КОНЦЕПТ -->
+<dialog id="modal">
+  <form method="dialog" class="x"><button aria-label="Закрити">✕</button></form>
+  <form id="form" novalidate>
+    <h3>Написати DESSERTY.MO.KAVA</h3>
+    <label>Ім'я<input name="who" required autocomplete="name" placeholder="Як до вас звертатись"></label>
+    <label>Тема<select name="topic"><option>Запитання</option><option>Торт на замовлення</option><option>Подарунковий бокс</option><option>Десерти</option><option>Кава та напої</option></select></label>
+    <label>Локація<select name="loc" id="locSel"></select></label>
+    <label>Бажана дата<input type="date" name="date"></label>
+    <label>Повідомлення<textarea name="msg" rows="3" placeholder="Смак, дизайн, кількість, побажання…"></textarea></label>
+    <button class="btn" type="submit">Підготувати повідомлення</button>
+  </form>
+  <div id="done" hidden>
+    <h3>Майже готово ✨</h3>
+    <p>Це концепт-форма: текст запиту сформовано нижче. Скопіюйте його й надішліть нам у директ.</p>
+    <pre id="out"></pre>
+    <div class="cta"><button class="btn" id="copy">Скопіювати</button><a class="btn alt" id="dm" target="_blank" rel="noopener" href="#">Відкрити директ</a></div>
+  </div>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
